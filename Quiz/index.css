@@ -1,0 +1,13 @@
+.contain{
+    
+border: 2px solid black;
+height: 190px;
+width: 200px;
+border-radius: 10px;
+padding-top: 8px;
+}
+.welcome{
+    background-color: aqua;
+    display: flex;
+    justify-content: center;
+}
